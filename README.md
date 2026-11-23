@@ -27,7 +27,7 @@ A responsive landing page for "Treact", a made-up React template product. It has
 ## Getting started
 
 ```bash
-git clone https://github.com/OptimusDigitalSuite/fes-module3-final-project.git
+git clone https://github.com/BillCampbell23/fes-module3-final-project.git
 cd fes-module3-final-project
 ```
 
